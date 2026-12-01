@@ -1,0 +1,49 @@
+{
+  "username": "Serenity-MIST",
+  "displayName": "SERENITY MIST",
+  "kicker": "// 霧 · DEVELOPER",
+  "tagline": "building apps for phones, TVs and desktops",
+
+  "theme": {
+    "accent": "#10B981"
+  },
+
+  "links": [],
+
+  "about": [
+    ["Role", "Flutter developer"],
+    ["Builds for", "Android · Android TV · Windows"],
+    ["Stack", "Dart · Flutter · Kotlin · JavaScript"],
+    ["Latest push", "{latestRepo}"],
+    ["Public repos", "{publicRepos}"],
+    ["This year", "{yearContributions} contributions"],
+    ["Off-hours", "anime · manga · games"]
+  ],
+
+  "projects": {
+    "max": 6,
+    "pinned": ["Zangetsu-Connect", "zangetsu-sources", "Zangetsu-Desktop"],
+    "includeForks": false,
+    "exclude": [],
+    "descriptions": {
+      "Zangetsu-Desktop": "Windows port of Zangetsu: the anime, movie and manga app on a big screen."
+    }
+  },
+
+  "contributions": {
+    "max": 4,
+    "extra": [],
+    "exclude": []
+  },
+
+  "stack": [
+    ["Flutter", "#54C5F8"],
+    ["Dart", "#00B4AB"],
+    ["Kotlin", "#7F52FF"],
+    ["JavaScript", "#F7DF1E"],
+    ["Android", "#3DDC84"],
+    ["Windows", "#2D9CFF"],
+    ["Git", "#F05032"],
+    ["GitHub Actions", "#E6EDF3"]
+  ]
+}

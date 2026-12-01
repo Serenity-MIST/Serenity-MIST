@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="84" viewBox="0 0 1280 84">
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#10B981" stop-opacity=".05"/></linearGradient></defs>
+<style>.in{opacity:0;animation:in .9s cubic-bezier(.2,.8,.2,1) forwards}@keyframes in{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}</style>
+<g class="in">
+  <text x="8" y="52" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18" fill="#10B981" letter-spacing="2">02</text>
+  <text x="54" y="54" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="3" fill="#ffffff">PROJECTS</text>
+</g>
+<rect x="260" y="43" height="2" width="0" fill="url(#ln)"><animate attributeName="width" to="846" begin=".3s" dur="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<text x="1256" y="51" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17" fill="#4d6b60">4 of 5 repos</text>
+</svg>

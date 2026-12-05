@@ -12,7 +12,7 @@
 
 <img src="./assets/section-whoami.svg" width="100%" alt="whoami" />
 
-<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: Zangetsu · today; Public repos: 6; This year: 230 contributions; Off-hours: anime · manga · games" />
+<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: Zangetsu · today; Public repos: 6; This year: 233 contributions; Off-hours: anime · manga · games" />
 
 <img src="./assets/section-projects.svg" width="100%" alt="projects" />
 

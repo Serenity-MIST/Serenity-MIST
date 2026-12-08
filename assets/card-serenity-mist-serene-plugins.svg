@@ -5,13 +5,13 @@
   <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
-  .run{stroke-dasharray:150 1622;animation:run 7s linear infinite;animation-delay:-8.5s}@keyframes run{to{stroke-dashoffset:-1772}}
+  .run{stroke-dasharray:150 1622;animation:run 7s linear infinite;animation-delay:-6.8s}@keyframes run{to{stroke-dashoffset:-1772}}
   .pulse{animation:pu 2s ease-in-out infinite}.p2{animation-delay:.35s}@keyframes pu{0%,100%{opacity:.25}50%{opacity:1}}
   .spin{animation:sp 9s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 </style>
 <rect x="1" y="1" width="638" height="248" rx="18" fill="url(#bg)" stroke="#183027"/>
 <rect class="run" x="1" y="1" width="638" height="248" rx="18" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" filter="url(#gl)"/>
-<text x="614" y="74" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="64" fill="#fff" opacity=".04">05</text>
+<text x="614" y="74" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="64" fill="#fff" opacity=".04">04</text>
 <rect x="30" y="30" width="72" height="72" rx="18" fill="url(#tile)" stroke="#10B981" stroke-opacity=".4"/>
 <g transform="translate(66 66)" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#gl)"><ellipse cx="0" cy="-12" rx="17" ry="6"/><path d="M-17 -12v10a17 6 0 0 0 34 0v-10M-17 -2v10a17 6 0 0 0 34 0v-10"/><circle class="pulse" cx="10" cy="5" r="2" fill="#10B981"/></g>
 <text x="124" y="60" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">Serene Plugins</text>

@@ -12,7 +12,7 @@
 
 <img src="./assets/section-whoami.svg" width="100%" alt="whoami" />
 
-<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: serene-plugins · today; Public repos: 8; This year: 257 contributions; Off-hours: anime · manga · games" />
+<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: Serene-Music · today; Public repos: 8; This year: 283 contributions; Off-hours: anime · manga · games" />
 
 <img src="./assets/section-projects.svg" width="100%" alt="projects" />
 
@@ -20,8 +20,8 @@
   <a href="https://github.com/Serenity-MIST/Zangetsu-Connect"><img src="./assets/card-serenity-mist-zangetsu-connect.svg" width="49%" alt="Serenity-MIST/Zangetsu-Connect" /></a>
   <a href="https://github.com/Serenity-MIST/zangetsu-sources"><img src="./assets/card-serenity-mist-zangetsu-sources.svg" width="49%" alt="Serenity-MIST/zangetsu-sources" /></a>
   <a href="https://github.com/Serenity-MIST/Zangetsu-Desktop"><img src="./assets/card-serenity-mist-zangetsu-desktop.svg" width="49%" alt="Serenity-MIST/Zangetsu-Desktop" /></a>
-  <a href="https://github.com/Serenity-MIST/serene-plugins"><img src="./assets/card-serenity-mist-serene-plugins.svg" width="49%" alt="Serenity-MIST/serene-plugins" /></a>
   <a href="https://github.com/Serenity-MIST/Serene-Music"><img src="./assets/card-serenity-mist-serene-music.svg" width="49%" alt="Serenity-MIST/Serene-Music" /></a>
+  <a href="https://github.com/Serenity-MIST/serene-plugins"><img src="./assets/card-serenity-mist-serene-plugins.svg" width="49%" alt="Serenity-MIST/serene-plugins" /></a>
   <a href="https://github.com/Serenity-MIST/infinite-cultivation-schedule"><img src="./assets/card-serenity-mist-infinite-cultivation-schedule.svg" width="49%" alt="Serenity-MIST/infinite-cultivation-schedule" /></a>
 </p>
 

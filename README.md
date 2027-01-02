@@ -12,7 +12,7 @@
 
 <img src="./assets/section-whoami.svg" width="100%" alt="whoami" />
 
-<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: serene-rust · today; Public repos: 10; This year: 1068 contributions; Off-hours: anime · manga · games" />
+<img src="./assets/terminal.svg" width="100%" alt="Role: Flutter developer; Builds for: Android · Android TV · Windows; Stack: Dart · Flutter · Kotlin · JavaScript; Latest push: serene-rust · 1d ago; Public repos: 10; This year: 1068 contributions; Off-hours: anime · manga · games" />
 
 <img src="./assets/section-projects.svg" width="100%" alt="projects" />
 
